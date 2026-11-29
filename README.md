@@ -1,4 +1,14 @@
 <h1 align="center">Hi there, I'm Venu 👋</h1>
+<div align="center">
+  <h3>🚀 Personal Portfolio</h3>
+  <p>
+    Check out my live projects, internship experience, and hackathon wins at 
+    <a href="https://vercel.app" target="_blank"><strong>venu-chandaka.vercel.app</strong></a>
+  </p>
+</div>
+
+
+
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3178C6&center=true&vCenter=true&width=500&lines=AI+Full-Stack+Developer;ML+Enthusiast;Computer+Science+Student" alt="Typing Effect" />
