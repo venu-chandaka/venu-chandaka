@@ -3,7 +3,7 @@
   <h3>🚀 Personal Portfolio</h3>
   <p>
     Check out my live projects, internship experience, and hackathon wins at 
-    <a href="https://vercel.app" target="_blank"><strong>venu-chandaka.vercel.app</strong></a>
+    <a href="https://venu-chandaka.vercel.app/" target="_blank"><strong>venu-chandaka.vercel.app</strong></a>
   </p>
 </div>
 
